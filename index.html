@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>NIP.SYS // Python · с нуля до нейросетей</title>
+<meta name="description" content="Изучаю Python с нуля — от первого Hello World до собственных нейросетей. Вехи в формате pytest, проекты, build in public.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0e14">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; object-src 'none'; base-uri 'self'">
+<link rel="icon" href="Python.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="space" aria-hidden="true"></canvas>
+
+<nav aria-label="Основная навигация">
+  <a href="#top" class="wm" aria-label="nip.sys python — наверх">
+    <svg class="snake-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+      <defs>
+        <linearGradient id="sg" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#4B8BBE"/>
+          <stop offset="1" stop-color="#FFD43B"/>
+        </linearGradient>
+      </defs>
+      <path d="M4 16 C4 12 9 12 9 9 C9 6 14 6 14 9 C14 12 20 12 20 8" fill="none" stroke="url(#sg)" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="20" cy="8" r="1.7" fill="#FFD43B"/>
+    </svg>
+    NIP<span class="sl">//</span><b>python</b>
+  </a>
+  <div class="nav-links">
+    <a href="#milestones"><span class="hash">#</span> вехи</a>
+    <a href="#projects"><span class="hash">#</span> проекты</a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-in">
+      <div class="eyebrow">python · build in public</div>
+      <h1 class="title"><span class="a">Изучаю Python</span><span class="b">с нуля.</span></h1>
+      <p class="sub">От первого <code>Hello World</code> до собственных нейросетей. Прозрачно, шаг за шагом.</p>
+
+      <div class="repl" role="img" aria-label="Сессия Python: путь от нуля к нейросетям и AI-агентам">
+        <div class="repl-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="repl-name">python3 — journey</span></div>
+        <pre class="repl-body"><span class="ln"><span class="pr">&gt;&gt;&gt;</span> <span class="k">from</span> journey <span class="k">import</span> Nikita</span>
+<span class="ln"><span class="pr">&gt;&gt;&gt;</span> me <span class="o">=</span> Nikita(start<span class="o">=</span><span class="s">"zero"</span>)</span>
+<span class="ln"><span class="pr">&gt;&gt;&gt;</span> me.path</span>
+<span class="ln out">[<span class="s">'python'</span>, <span class="s">'ml'</span>, <span class="s">'neural nets'</span>, <span class="s">'ai agents'</span>]</span>
+<span class="ln"><span class="pr">&gt;&gt;&gt;</span> me.status</span>
+<span class="ln out"><span class="s">'обучается'</span> <span class="cur">▌</span></span></pre>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#milestones" class="btn btn-fill">мои вехи <span aria-hidden="true">→</span></a>
+        <a href="#projects" class="btn btn-ghost">проекты</a>
+      </div>
+    </div>
+    <div class="scroll" aria-hidden="true"><span>листай</span><span class="ch"></span></div>
+  </section>
+
+  <section class="sec" id="milestones">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="ey"><span class="hash">#</span> вехи пути</div>
+        <h2 class="h">pytest</h2>
+      </div>
+      <div class="console panel rv">
+        <div class="console-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="console-cmd"><span class="pr">$</span> pytest journey/ -v</span>
+        </div>
+        <div class="console-body">
+          <div class="collected">collected <span id="mileTotal">0</span> items · кликни тест, чтобы отметить пройденным</div>
+          <div id="milestones-grid" class="tests"></div>
+          <div class="summary" id="mileSummary"><span class="bar-eq">══</span> <span class="pass-n">0 passed</span>, <span class="pend-n">0 pending</span> <span class="bar-eq">══</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="projects">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="ey"><span class="hash">#</span> build in public</div>
+        <h2 class="h">модули</h2>
+      </div>
+      <div class="grid">
+
+        <article class="panel card rv">
+          <div class="file-bar"><span class="fdot"></span><span class="fname">cli_toolkit<span class="ext">.py</span></span><span class="stat todo"># todo</span></div>
+          <div class="card-in">
+            <h3>Python CLI Toolkit</h3>
+            <p class="doc">"""Набор утилит командной строки — первые настоящие скрипты на Python."""</p>
+            <div class="tags"><span class="tag">import argparse</span><span class="tag">import os</span></div>
+            <div class="card-prog"><i></i></div>
+          </div>
+        </article>
+
+        <article class="panel card rv">
+          <div class="file-bar"><span class="fdot"></span><span class="fname">prompt_lab<span class="ext">.py</span></span><span class="stat todo"># todo</span></div>
+          <div class="card-in">
+            <h3>LLM Prompt Lab</h3>
+            <p class="doc">"""Площадка для экспериментов с промптами и LLM API. Build in public."""</p>
+            <div class="tags"><span class="tag">import openai</span><span class="tag">import json</span></div>
+            <div class="card-prog"><i></i></div>
+          </div>
+        </article>
+
+        <article class="panel card rv">
+          <div class="file-bar"><span class="fdot"></span><span class="fname">neural_net<span class="ext">.py</span></span><span class="stat todo"># todo</span></div>
+          <div class="card-in">
+            <h3>Своя нейросеть</h3>
+            <p class="doc">"""Полносвязная сеть с нуля на NumPy: forward, backprop, обучение."""</p>
+            <div class="tags"><span class="tag">import numpy</span><span class="tag">class Net</span></div>
+            <div class="card-prog"><i></i></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <button class="zen" id="zen" type="button" aria-label="import this — следующая строка Дзена Python">
+    <span class="zen-cmd"><span class="pr">&gt;&gt;&gt;</span> import this</span>
+    <span class="zen-line" id="zenLine">Beautiful is better than ugly.</span>
+    <span class="zen-ru" id="zenRu">Красивое лучше уродливого.</span>
+  </button>
+  <div class="fc">© <span id="year">2026</span> NIP.SYS · Python Neural Path</div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
